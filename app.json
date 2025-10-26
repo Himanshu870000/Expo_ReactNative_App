@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "ReactNativeAssignment",
+    "slug": "reactnativeassignment",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.himanshu777.reactnativeassignment",
+      "permissions": [],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.himanshu777.reactnativeassignment"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ba4fbe7c-634c-475c-9e9e-103499f89319"
+      }
+    },
+    "jsEngine": "jsc"
+  }
+}

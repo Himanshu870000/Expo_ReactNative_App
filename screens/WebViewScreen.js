@@ -35,7 +35,10 @@ export default function WebViewScreen({ navigation }) {
             sendNotification("🎬 Tap this to open Video Player!", "VideoPlayer")
           }
         />
-        <Button
+       
+      </View>
+      <View style={styles.button2}>
+      <Button
           title="Go to Video Player"
           onPress={() => navigation.navigate("VideoPlayer")}
         />
@@ -49,7 +52,12 @@ const styles = StyleSheet.create({
   buttons: {
     flexDirection: "row",
     justifyContent: "space-around",
-    padding: 10,
+    padding: 20,
     flexWrap: "wrap",
+  },
+  button2: {
+    justifyContent: "space-around",
+    marginBottom:20,
+    paddingHorizontal:20
   },
 });

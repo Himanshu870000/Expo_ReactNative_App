@@ -52,7 +52,7 @@ export default function VideoPlayerScreen() {
           ? `${(status.positionMillis / 1000).toFixed(0)}s / ${
               (status.durationMillis / 1000).toFixed(0)
             }s`
-          : "Loading..."}
+          : ""}
       </Text>
     </View>
   );
